@@ -1,0 +1,6 @@
+# Reflection {.unnumbered}
+
+
+
+
+The hardest part of this research project was learning how to use R and VS Code. I underestimated how difficult it would be to organize my files, run the correct commands, and troubleshoot errors. There were several times when I struggled to understand why my code was not working or why parts of my paper were not appearing in the PDF. Another challenge was determining how to categorize Twitch messages that sounded negative but were actually instructions related to a video game. My coding rules could have been clearer about how to handle those situations. One thing my data could not answer was whether Twitch chat directly affected the mental health of streamers or viewers. If I were to complete this project again, I would spend more time learning R before beginning my analysis, develop clearer coding rules, collect a larger sample of messages, and include a second coder to improve reliability.

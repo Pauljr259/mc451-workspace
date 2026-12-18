@@ -1,0 +1,37 @@
+# Introduction
+
+<!--
+WHAT GOES HERE (Introduction row, 30 points)
+
+Paste and revise from your Project Prospectus and your Topic Selection and Research Questions.
+
+- Your question, stated plainly in the first paragraph.
+- Why it is worth asking, with the studies that came before you cited.
+- Your theory, doing work: what it leads you to expect, and why.
+- Your research questions or hypotheses, each one numbered (RQ1, H1).
+- Promise only what your study can show.
+-->
+
+## The Question
+
+ How often do Twitch viewers send positive, negative, or neutral messages toward streamers? Twitch allows viewers to communicate with streamers in real time, creating an environment where people can express support, criticism, humor, and frustration. I chose this topic because I am interested in the relationship between online interactions and mental health. By examining Twitch chat messages, this study explores the types of interactions streamers experience and how frequently different message tones appear. Although chat messages alone cannot determine someone's mental health, they can help us understand the communication environment surrounding streamers.
+
+## What Earlier Studies Found
+
+Twitch viewers have several reasons to watch a stream, including entertainment and the chance to interact with other people (Hilvert-Bruce et al., 2018; Sjöblom & Hamari, 2017). Researchers have described how viewers build communities around a stream and how some viewers become friends through chat (Hamilton et al., 2014; Sheng & Kairam, 2020). The size of the audience can shape that experience. Flores-Saviaga et al. (2020) analyzed more than 12 million chat messages and 45 hours of video. They described close conversations in small streams and compared the crowds in some large streams to stadium audiences.
+
+Who speaks and who responds also matter. In an experiment, Wulf et al. (2021) found that how a streamer addressed viewers and whether he responded to chat affected how connected viewers felt to him. Seering et al. (2017) found evidence that Twitch users imitated behavior they saw in chat. Even deciding what a message means can be difficult. Kim et al. (2022) documented how viewers used emotes in place of letters in toxic messages. In my study, a similar challenge arose when a command aimed at a game character sounded like a threat to another person.
+
+Research on well-being shows why it matters to distinguish a message from the experience of the person reading it. Some Twitch viewers described turning to streams for distraction and companionship during difficult periods (de Wit et al., 2020). Wolff and Shen (2024) surveyed viewers about participation, social connections, and well-being. On the streamer side, Chen et al. (2024) studied burnout among live streamers in China. My sample contains chat messages alone. I can compare how often different tones appeared in the two chats, but I cannot tell how a particular message affected someone’s mental health.
+
+## The Theory
+
+Social Learning Theory explains how people learn behaviors by observing others (Bandura, 1977). This theory applies to Twitch because viewers can see how other people interact with a streamer in real time. For example, when viewers see someone receive attention for making a negative comment, they may be encouraged to make similar comments. The same could happen with positive and supportive messages. Based on this theory, I expect viewers to display similar communication patterns within the same Twitch chat. However, this study cannot determine whether viewers intentionally copied one another.
+
+## Research Questions and Hypotheses
+
+RQ1: How frequently do positive, negative, and neutral messages appear in Twitch chats?
+
+RQ2: How does the tone of Twitch chat messages differ between Scooter Magruder and CaseOh?
+
+H1: Positive and neutral messages will occur more frequently than negative messages in both Twitch chats.

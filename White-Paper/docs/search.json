@@ -1,0 +1,289 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Twitch Chat and Mental Health: A Content Analysis",
+    "section": "",
+    "text": "Abstract\nThis study examined how often positive, negative, and neutral messages appeared in two Twitch chats and how the tone of messages differed between the two streams. I chose this topic because I wanted to understand the kinds of comments streamers receive and what those comments can tell us about the atmosphere in their chats. I collected 51 messages from screenshots taken in October 2026. The sample included 31 messages from Scooter Magruder’s chat during a Dallas Cowboys game and 20 from CaseOh’s chat during a scary video. I used convenience sampling because I selected messages visible in the available screenshots. I coded each message for tone, interaction type, target, mental health references, potential mental health impact, and emotional content. Of the 51 messages, 18 were positive, nine were negative, nine were neutral, and 15 fell into other categories. Positive messages accounted for 38.7% of Scooter Magruder’s chat sample and 30% of CaseOh’s. The difference was not statistically significant (p = .525). A reliability check on five messages found agreement on 13 of 30 coding decisions, or 43.3%. That low agreement limits confidence in the tone comparisons. The small sample also makes it difficult to generalize the findings to other Twitch communities. The messages showed how viewers communicated, but they could not establish how streamers felt after reading them or whether chat affected anyone’s mental health. References follow APA 7th edition.",
+    "crumbs": [
+      "Abstract"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html",
+    "href": "01-introduction.html",
+    "title": "1  Introduction",
+    "section": "",
+    "text": "1.1 The Question\nHow often do Twitch viewers send positive, negative, or neutral messages toward streamers? Twitch allows viewers to communicate with streamers in real time, creating an environment where people can express support, criticism, humor, and frustration. I chose this topic because I am interested in the relationship between online interactions and mental health. By examining Twitch chat messages, this study explores the types of interactions streamers experience and how frequently different message tones appear. Although chat messages alone cannot determine someone’s mental health, they can help us understand the communication environment surrounding streamers.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#what-earlier-studies-found",
+    "href": "01-introduction.html#what-earlier-studies-found",
+    "title": "1  Introduction",
+    "section": "1.2 What Earlier Studies Found",
+    "text": "1.2 What Earlier Studies Found\nTwitch viewers have several reasons to watch a stream, including entertainment and the chance to interact with other people (Hilvert-Bruce et al., 2018; Sjöblom & Hamari, 2017). Researchers have described how viewers build communities around a stream and how some viewers become friends through chat (Hamilton et al., 2014; Sheng & Kairam, 2020). The size of the audience can shape that experience. Flores-Saviaga et al. (2020) analyzed more than 12 million chat messages and 45 hours of video. They described close conversations in small streams and compared the crowds in some large streams to stadium audiences.\nWho speaks and who responds also matter. In an experiment, Wulf et al. (2021) found that how a streamer addressed viewers and whether he responded to chat affected how connected viewers felt to him. Seering et al. (2017) found evidence that Twitch users imitated behavior they saw in chat. Even deciding what a message means can be difficult. Kim et al. (2022) documented how viewers used emotes in place of letters in toxic messages. In my study, a similar challenge arose when a command aimed at a game character sounded like a threat to another person.\nResearch on well-being shows why it matters to distinguish a message from the experience of the person reading it. Some Twitch viewers described turning to streams for distraction and companionship during difficult periods (de Wit et al., 2020). Wolff and Shen (2024) surveyed viewers about participation, social connections, and well-being. On the streamer side, Chen et al. (2024) studied burnout among live streamers in China. My sample contains chat messages alone. I can compare how often different tones appeared in the two chats, but I cannot tell how a particular message affected someone’s mental health.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#the-theory",
+    "href": "01-introduction.html#the-theory",
+    "title": "1  Introduction",
+    "section": "1.3 The Theory",
+    "text": "1.3 The Theory\nSocial Learning Theory explains how people learn behaviors by observing others (Bandura, 1977). This theory applies to Twitch because viewers can see how other people interact with a streamer in real time. For example, when viewers see someone receive attention for making a negative comment, they may be encouraged to make similar comments. The same could happen with positive and supportive messages. Based on this theory, I expect viewers to display similar communication patterns within the same Twitch chat. However, this study cannot determine whether viewers intentionally copied one another.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "01-introduction.html#research-questions-and-hypotheses",
+    "href": "01-introduction.html#research-questions-and-hypotheses",
+    "title": "1  Introduction",
+    "section": "1.4 Research Questions and Hypotheses",
+    "text": "1.4 Research Questions and Hypotheses\nRQ1: How frequently do positive, negative, and neutral messages appear in Twitch chats?\nRQ2: How does the tone of Twitch chat messages differ between Scooter Magruder and CaseOh?\nH1: Positive and neutral messages will occur more frequently than negative messages in both Twitch chats.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html",
+    "href": "02-methods.html",
+    "title": "2  Methods",
+    "section": "",
+    "text": "2.1 Unit of Analysis\nThe unit of analysis for this study was one individual Twitch chat message. Each message was treated as a separate observation, regardless of whether the same viewer sent multiple messages. Messages were examined based on their tone, type of interaction, and intended target to better understand how viewers communicated during livestreams.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#data-source",
+    "href": "02-methods.html#data-source",
+    "title": "2  Methods",
+    "section": "2.2 Data Source",
+    "text": "2.2 Data Source\nThe data for this study were collected from Twitch in October 2026. Two streamers were selected for this study, Scooter Magruder and CaseOh. Scooter Magruder’s stream featured live reactions to a Dallas Cowboys game, while CaseOh’s stream featured reactions to a scary video. These streamers provided two different entertainment environments for examining how viewers communicated through Twitch chat.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#sample",
+    "href": "02-methods.html#sample",
+    "title": "2  Methods",
+    "section": "2.3 Sample",
+    "text": "2.3 Sample\nThe sample consisted of 51 Twitch chat messages, including 31 messages from Scooter Magruder’s stream and 20 messages from CaseOh’s stream. I used convenience sampling by collecting messages visible in screenshots taken from each stream. Each message was recorded individually for analysis. Because the sample was limited to messages visible in the screenshots, it may not represent the entire conversation or the behavior of all viewers within either stream",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#the-codebook",
+    "href": "02-methods.html#the-codebook",
+    "title": "2  Methods",
+    "section": "2.4 The Codebook",
+    "text": "2.4 The Codebook\nThe codebook was developed to organize Twitch chat messages into six variables. Message tone identified whether a message was positive, negative, neutral, or mixed. Interaction type identified how viewers communicated, such as asking questions, making jokes, or giving instructions. Target identified who or what the message was directed toward. Mental health reference identified whether a message explicitly mentioned mental health. Potential mental health impact examined whether a message could be interpreted as supportive, harmful, or having no clear mental health implications. Emotional content identified emotions expressed within each message, such as excitement, frustration, or happiness. These variables helped organize the messages and identify communication patterns without assuming how streamers or viewers actually felt. The full codebook is in Appendix A.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#cases-that-did-not-fit",
+    "href": "02-methods.html#cases-that-did-not-fit",
+    "title": "2  Methods",
+    "section": "2.5 Cases That Did Not Fit",
+    "text": "2.5 Cases That Did Not Fit\nSome messages were difficult to categorize because their wording could have multiple meanings. For example, certain video game instructions sounded threatening when taken out of context. I classified these messages as game commands under interaction type and negative under message tone when their wording expressed hostility. Using separate variables allowed me to distinguish the purpose of a message from its tone. This helped account for messages that did not fit neatly into a single category.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#preparing-the-data",
+    "href": "02-methods.html#preparing-the-data",
+    "title": "2  Methods",
+    "section": "2.6 Preparing the Data",
+    "text": "2.6 Preparing the Data\nThe 51 Twitch chat messages were organized into an Excel spreadsheet, with each row representing one message. The spreadsheet included the streamer, timestamp, username, original message, and six coding variables. Messages from both streams were combined into one dataset to allow comparisons between the two streamers.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "02-methods.html#reliability",
+    "href": "02-methods.html#reliability",
+    "title": "2  Methods",
+    "section": "2.7 Reliability",
+    "text": "2.7 Reliability\nA stability check was conducted using five messages from CaseOh’s Twitch stream. Each message was evaluated across six coding variables, resulting in 30 coding decisions. Thirteen of the 30 decisions matched the original coding, producing an agreement rate of 43.3%. The exact amount of time between coding rounds was not recorded. Differences in category options between rounds may have contributed to the low agreement rate. The study was also limited by the lack of an independent second coder. These limitations should be considered when interpreting the findings.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Methods</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html",
+    "href": "03-results.html",
+    "title": "3  Results",
+    "section": "",
+    "text": "3.1 Descriptive Statistics\nThe sample included 51 messages from two Twitch chats. Of these, 18 had tone labels containing “positive,” 9 contained “negative,” and 9 contained “neutral.” The remaining 15 labels included descriptions such as “Fearful” and “Directive / intense.” Table 3.1 groups the saved labels by these words, so “Playful / positive” counts as positive.\nTable 3.1: Message counts by stream and wording of the tone label.\n\n\n\n\n\n\n\nPositive\nNegative\nNeutral\nOther\nTotal\n\n\n\n\nScooter Magruder\n12\n8\n6\n5\n31\n\n\nCaseOh\n6\n1\n3\n10\n20\n\n\nTotal\n18\n9\n9\n15\n51\nThe most frequent interaction label was game command or instruction (4 messages). The streamer was the target of 19 messages. The saved labels indicated no explicit mental health reference in 50 messages and an indirect or ambiguous reference in one. The potential impact label indicated no clear mental health signal in 21 messages. Emotional content was absent or unclear in 8 messages.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#figures",
+    "href": "03-results.html#figures",
+    "title": "3  Results",
+    "section": "3.2 Figures",
+    "text": "3.2 Figures\nFigure 3.1 compares the percentage of messages with positive tone labels within each stream.\n\n\n\n\n\n\n\n\nFigure 3.1: Share of tone labels containing the word positive.\n\n\n\n\n\nFigure 3.2 shows how often viewers addressed the streamer directly according to the target label.\n\n\n\n\n\n\n\n\nFigure 3.2: Share of messages coded as targeting the streamer.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#the-test",
+    "href": "03-results.html#the-test",
+    "title": "3  Results",
+    "section": "3.3 The Test",
+    "text": "3.3 The Test\nAn exploratory Pearson chi-square test compared the proportion of positive labels across the two streams. All other labels, including unclear labels, formed the comparison group. The difference was not statistically significant, \\(\\chi^2\\)(1) = 0.404, p = 0.525, Cramér’s V = 0.089. This test addressed positive labels alone. The comparison of positive and neutral counts with negative counts was descriptive.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "03-results.html#qualitative-themes",
+    "href": "03-results.html#qualitative-themes",
+    "title": "3  Results",
+    "section": "3.4 Qualitative Themes",
+    "text": "3.4 Qualitative Themes\nFollowing the score. In the football chat, one viewer noted the score with “Colts down 20-0 lol.” Another raised the possibility of a comeback with “IMAGIN E IF THEY COMEBACK.”\nGiving gameplay instructions. In CaseOh’s chat, viewers used short commands such as “FASTER” and “JUST TAKE THE GD SHOT.”\nExpressing fear and confusion. Some viewers described their own reactions to the game. One wrote “THIS GAME IS SCARY,” and another wrote “IM SO CONFUSED.”",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html",
+    "href": "04-discussion.html",
+    "title": "4  Discussion",
+    "section": "",
+    "text": "4.1 Answering the Question\nPositive messages appeared more frequently than negative or neutral messages across the two Twitch chats. Of the 51 messages analyzed, 18 were positive, nine were negative, nine were neutral, and 15 fell into other categories. Scooter Magruder’s chat had a higher percentage of positive messages (38.7%) than CaseOh’s chat (30%). The findings supported my hypothesis when positive and neutral messages were combined. Social Learning Theory suggests that viewers may develop similar communication behaviors by observing others. Although repeated communication patterns appeared within both chats, this study could not determine whether viewers learned these behaviors from one another.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html#significance-and-size",
+    "href": "04-discussion.html#significance-and-size",
+    "title": "4  Discussion",
+    "section": "4.2 Significance and Size",
+    "text": "4.2 Significance and Size\nThe difference in positive message frequency between the two Twitch chats was not statistically significant (p = .525). The effect size was small (Cramér’s V = .089), suggesting a weak association between the streamer and whether a message received a positive tone label. Although Scooter Magruder’s chat had a higher percentage of positive messages, the evidence was insufficient to conclude that the two chats consistently differed in positive message frequency.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "04-discussion.html#limits",
+    "href": "04-discussion.html#limits",
+    "title": "4  Discussion",
+    "section": "4.3 Limits",
+    "text": "4.3 Limits\nOne limitation of this study was the small sample of 51 messages from only two Twitch streamers. Because messages were collected through convenience sampling, the findings cannot represent all Twitch viewers. Another limitation was the single-coder design. Having a second independent coder would have allowed for comparisons between coding decisions and helped identify potential personal bias. Message tone was particularly vulnerable to interpretation because sarcasm, humor, and gaming instructions can be difficult to understand without additional context. The stability agreement of 43.3% also raises concerns about coding consistency. Finally, this study examined chat messages and could not establish whether those messages affected the mental health of viewers or streamers.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "05-reflection.html",
+    "href": "05-reflection.html",
+    "title": "Reflection",
+    "section": "",
+    "text": "The hardest part of this research project was learning how to use R and VS Code. I underestimated how difficult it would be to organize my files, run the correct commands, and troubleshoot errors. There were several times when I struggled to understand why my code was not working or why parts of my paper were not appearing in the PDF. Another challenge was determining how to categorize Twitch messages that sounded negative but were actually instructions related to a video game. My coding rules could have been clearer about how to handle those situations. One thing my data could not answer was whether Twitch chat directly affected the mental health of streamers or viewers. If I were to complete this project again, I would spend more time learning R before beginning my analysis, develop clearer coding rules, collect a larger sample of messages, and include a second coder to improve reliability.",
+    "crumbs": [
+      "Reflection"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "References",
+    "section": "",
+    "text": "References\nBandura, A. (1977). Social learning theory. Prentice-Hall.\nChen, S., Wang, H., Yang, S., Zhang, F., Gao, X., & Liu, Z. (2024). Burnout among Chinese live streamers: Prevalence and correlates. PLOS ONE, 19(5), Article e0301984. https://doi.org/10.1371/journal.pone.0301984\nde Wit, J., van der Kraan, A., & Theeuwes, J. (2020). Live streams on Twitch help viewers cope with difficult periods in life. Frontiers in Psychology, 11, Article 586975. https://doi.org/10.3389/fpsyg.2020.586975\nFlores-Saviaga, C., Hammer, J., Flores, J. P., Seering, J., Reeves, S., & Savage, S. (2020). Audience and streamer participation at scale on Twitch [Preprint]. arXiv. https://arxiv.org/abs/2012.00215\nHamilton, W. A., Garretson, O., & Kerne, A. (2014). Streaming on Twitch: Fostering participatory communities of play within live mixed media. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (pp. 1315–1324). Association for Computing Machinery. https://doi.org/10.1145/2556288.2557048\nHilvert-Bruce, Z., Neill, J. T., Sjöblom, M., & Hamari, J. (2018). Social motivations of live-streaming viewer engagement on Twitch. Computers in Human Behavior, 84, 58–67. https://doi.org/10.1016/j.chb.2018.02.013\nKim, J., Wohn, D. Y., & Cha, M. (2022). Understanding and identifying the use of emotes in toxic chat on Twitch. Online Social Networks and Media, 27, Article 100180. https://doi.org/10.1016/j.osnem.2021.100180\nSeering, J., Kraut, R. E., & Dabbish, L. (2017). Shaping pro and anti-social behavior on Twitch through moderation and example-setting. In Proceedings of the 2017 ACM Conference on Computer Supported Cooperative Work and Social Computing (pp. 111–125). Association for Computing Machinery. https://doi.org/10.1145/2998181.2998277\nSheng, J. T., & Kairam, S. R. (2020). From virtual strangers to IRL friends: Relationship development in livestreaming communities on Twitch. Proceedings of the ACM on Human-Computer Interaction, 4(CSCW2), Article 94. https://doi.org/10.1145/3415165\nSjöblom, M., & Hamari, J. (2017). Why do people watch others play video games? An empirical study on the motivations of Twitch users. Computers in Human Behavior, 75, 985–996. https://doi.org/10.1016/j.chb.2016.10.019\nWolff, G. H., & Shen, C. (2024). Social live-streaming use and well-being: Examining participation, financial commitment, social capital, and psychological well-being on Twitch.tv. Social Science Computer Review, 42(6), 1338–1358. https://doi.org/10.1177/08944393231224543\nWulf, T., Schneider, F. M., & Queck, J. (2021). Exploring viewers’ experiences of parasocial interactions with videogame streamers on Twitch. Cyberpsychology, Behavior, and Social Networking, 24(10), 648–653. https://doi.org/10.1089/cyber.2020.0546",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>references.html</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html",
+    "href": "appendix-codebook.html",
+    "title": "Appendix A — Codebook",
+    "section": "",
+    "text": "A.1 Unit of Analysis\nThe unit of analysis was one individual Twitch chat message. The sample consisted of 51 messages, including 31 from Scooter Magruder and 20 from CaseOh. Each message was evaluated using six variables.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#message-tone",
+    "href": "appendix-codebook.html#message-tone",
+    "title": "Appendix A — Codebook",
+    "section": "A.2 Message Tone",
+    "text": "A.2 Message Tone\nDefinition: The overall tone expressed in a message.\nCodes: Positive, negative, neutral, and other.\nCoding rule: Messages containing praise or encouragement were considered positive. Messages expressing criticism were considered negative. Messages without an obvious positive or negative tone were considered neutral. Remaining tone labels were grouped as other for analysis.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#interaction-type",
+    "href": "appendix-codebook.html#interaction-type",
+    "title": "Appendix A — Codebook",
+    "section": "A.3 Interaction Type",
+    "text": "A.3 Interaction Type\nDefinition: The purpose of the viewer’s message.\nCodes include questions, reactions, complaints, compliments, game commands, jokes, and encouragement.\nCoding rule: Messages were categorized according to their primary purpose. Instructions related to gameplay were classified as game commands.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#target",
+    "href": "appendix-codebook.html#target",
+    "title": "Appendix A — Codebook",
+    "section": "A.4 Target",
+    "text": "A.4 Target\nDefinition: The person, group, or subject toward which a message was directed.\nCodes include streamer, other viewers, moderators, gameplay, sports teams, players, and unclear targets.\nCoding rule: The intended recipient or subject was identified using the wording and context of the message.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#mental-health-reference",
+    "href": "appendix-codebook.html#mental-health-reference",
+    "title": "Appendix A — Codebook",
+    "section": "A.5 Mental Health Reference",
+    "text": "A.5 Mental Health Reference\nDefinition: Whether a message contained a reference to mental health.\nObserved codes: No explicit reference and indirect or ambiguous reference.\nCoding rule: Messages were evaluated for language suggesting mental health concerns without assuming a diagnosis.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#potential-mental-health-impact",
+    "href": "appendix-codebook.html#potential-mental-health-impact",
+    "title": "Appendix A — Codebook",
+    "section": "A.6 Potential Mental Health Impact",
+    "text": "A.6 Potential Mental Health Impact\nDefinition: The potential supportive or negative emotional signals contained in a message.\nCodes include potential supportive signal, possible negative emotional signal, potential distress signal, no clear mental health signal, and unclear.\nCoding rule: Messages were evaluated based on their wording without assuming that an actual mental health effect occurred.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  },
+  {
+    "objectID": "appendix-codebook.html#emotional-content",
+    "href": "appendix-codebook.html#emotional-content",
+    "title": "Appendix A — Codebook",
+    "section": "A.7 Emotional Content",
+    "text": "A.7 Emotional Content\nDefinition: The emotion or attitude expressed in a message.\nCodes include excitement, frustration, fear, confusion, humor, admiration, disappointment, and unclear emotion.\nCoding rule: Emotional content was identified through wording and context. When an emotion could not be determined, it was classified as unclear.",
+    "crumbs": [
+      "Appendices",
+      "<span class='chapter-number'>A</span>  <span class='chapter-title'>Codebook</span>"
+    ]
+  }
+]

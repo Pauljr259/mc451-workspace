@@ -1,0 +1,55 @@
+# Codebook
+
+
+
+## Unit of Analysis
+
+The unit of analysis was one individual Twitch chat message. The sample consisted of 51 messages, including 31 from Scooter Magruder and 20 from CaseOh. Each message was evaluated using six variables.
+
+## Message Tone
+
+Definition: The overall tone expressed in a message.
+
+Codes: Positive, negative, neutral, and other.
+
+Coding rule: Messages containing praise or encouragement were considered positive. Messages expressing criticism were considered negative. Messages without an obvious positive or negative tone were considered neutral. Remaining tone labels were grouped as other for analysis.
+
+## Interaction Type
+
+Definition: The purpose of the viewer's message.
+
+Codes include questions, reactions, complaints, compliments, game commands, jokes, and encouragement.
+
+Coding rule: Messages were categorized according to their primary purpose. Instructions related to gameplay were classified as game commands.
+
+## Target
+
+Definition: The person, group, or subject toward which a message was directed.
+
+Codes include streamer, other viewers, moderators, gameplay, sports teams, players, and unclear targets.
+
+Coding rule: The intended recipient or subject was identified using the wording and context of the message.
+
+## Mental Health Reference
+
+Definition: Whether a message contained a reference to mental health.
+
+Observed codes: No explicit reference and indirect or ambiguous reference.
+
+Coding rule: Messages were evaluated for language suggesting mental health concerns without assuming a diagnosis.
+
+## Potential Mental Health Impact
+
+Definition: The potential supportive or negative emotional signals contained in a message.
+
+Codes include potential supportive signal, possible negative emotional signal, potential distress signal, no clear mental health signal, and unclear.
+
+Coding rule: Messages were evaluated based on their wording without assuming that an actual mental health effect occurred.
+
+## Emotional Content
+
+Definition: The emotion or attitude expressed in a message.
+
+Codes include excitement, frustration, fear, confusion, humor, admiration, disappointment, and unclear emotion.
+
+Coding rule: Emotional content was identified through wording and context. When an emotion could not be determined, it was classified as unclear.

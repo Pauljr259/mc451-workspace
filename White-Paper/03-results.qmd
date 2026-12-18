@@ -1,0 +1,74 @@
+# Results
+
+```{r}
+#| label: chat-data
+#| include: false
+# Snapshot of codes.csv from MC451_Results.zip, one row per message.
+d <- read.csv(text = "stream,message_tone,interaction_type,target,mental_health_reference,potential_mental_health_impact,emotional_content\nScooter Magruder,Positive,Support / encouragement,Streamer,No explicit reference,Potential supportive signal (text only),Excitement / humor\nScooter Magruder,Unclear,Name call / reaction,Unclear / general,No explicit reference,No clear mental-health signal,None / unclear\nScooter Magruder,Neutral,Answer / response,Streamer,No explicit reference,No clear mental-health signal,None / unclear\nScooter Magruder,Negative / critical,Sports opinion / disagreement,Sports teams,No explicit reference,Potential distress signal (text only),Frustration / disagreement\nScooter Magruder,Positive,Answer / response,Streamer,No explicit reference,Potential supportive signal (text only),Agreement / enthusiasm\nScooter Magruder,Positive,Answer / response,Streamer,No explicit reference,Potential supportive signal (text only),Agreement / enthusiasm\nScooter Magruder,Positive,Support / encouragement,Streamer,No explicit reference,Potential supportive signal (text only),Excitement / admiration\nScooter Magruder,Positive,Reaction / speculation,Streamer,No explicit reference,Potential supportive signal (text only),Excitement\nScooter Magruder,Neutral,Sports update / reaction,Sports teams,No explicit reference,No clear mental-health signal,Humor\nScooter Magruder,Positive,Reaction / speculation,Streamer,No explicit reference,Potential supportive signal (text only),Excitement\nScooter Magruder,Neutral,Sports analysis / comment,Sports play / players,No explicit reference,No clear mental-health signal,None / unclear\nScooter Magruder,Positive,Agreement / response,Other viewer / chat,No explicit reference,Potential supportive signal (text only),Agreement\nScooter Magruder,Positive,Agreement / response,Other viewer / chat,No explicit reference,Potential supportive signal (text only),Agreement\nScooter Magruder,Negative / frustrated,Complaint,Streamer,No explicit reference,Potential distress signal (text only),Frustration / annoyance\nScooter Magruder,Negative / frustrated,Complaint,Advertisement / platform,No explicit reference,Potential distress signal (text only),Frustration / annoyance\nScooter Magruder,Playful / positive,Joke / wordplay,Sports player,No explicit reference,No clear mental-health signal,Humor\nScooter Magruder,Negative / critical,Evaluation / opinion,Sports player,No explicit reference,No clear mental-health signal,Disapproval\nScooter Magruder,Negative / critical,Prediction / opinion,Sports team,No explicit reference,No clear mental-health signal,Disagreement / confidence\nScooter Magruder,Neutral,Sports information / observation,Sports players,No explicit reference,No clear mental-health signal,None / unclear\nScooter Magruder,Neutral,Unclear / punctuation,General chat / unclear,No explicit reference,No clear mental-health signal,None / unclear\nScooter Magruder,Negative / teasing,Teasing / criticism,Streamer,No explicit reference,Potential distress signal (text only),Humor / teasing\nScooter Magruder,Neutral,Unclear short response,General chat / unclear,No explicit reference,No clear mental-health signal,None / unclear\nScooter Magruder,Positive,Compliment / approval,Streamer,No explicit reference,Potential supportive signal (text only),Appreciation\nScooter Magruder,Directive / critical,Instruction / correction,Streamer,No explicit reference,Potential distress signal (text only),Correction / mild frustration\nScooter Magruder,Positive,Support / slogan,Streamer,No explicit reference,Potential supportive signal (text only),Support / enthusiasm\nScooter Magruder,Negative / critical,Sports opinion / disagreement,Sports teams,No explicit reference,No clear mental-health signal,Disagreement\nScooter Magruder,Concerned / serious,Statement / disclosure,Streamer,Indirect / ambiguous,Unclear / cannot infer,Concern / uncertainty\nScooter Magruder,Positive,Reaction / speculation,Sports team,No explicit reference,Potential supportive signal (text only),Hope / excitement\nScooter Magruder,Unclear / emotional reaction,Reaction,Sports game / event,No explicit reference,No clear mental-health signal,Strong reaction / unclear\nScooter Magruder,Unclear / emotional reaction,Reaction,Sports game / event,No explicit reference,No clear mental-health signal,Strong reaction / unclear\nScooter Magruder,Negative / frustrated,Prediction / reaction,Sports team,No explicit reference,Potential distress signal (text only),Frustration / disappointment\nCaseOh,Positive,Compliment / admiration,Streamer,No explicit reference,Potential supportive signal (text only),Affection / admiration\nCaseOh,Positive,Compliment / admiration,Streamer,No explicit reference,Potential supportive signal (text only),Affection / admiration\nCaseOh,Positive / playful,Reaction / exaggerated expression,Streamer,No explicit reference,Potential supportive signal (text only),Excitement / attraction\nCaseOh,Positive / playful,Reaction / exaggerated expression,Streamer,No explicit reference,Potential supportive signal (text only),Excitement / attraction\nCaseOh,Confused / uncertain,Comment / reaction,Chat / audience,No explicit reference,No clear mental-health signal,Confusion\nCaseOh,Positive,Compliment / admiration,Streamer,No explicit reference,Potential supportive signal (text only),Affection / admiration\nCaseOh,Directive / impatient,Game command / instruction,Game / gameplay,No explicit reference,Possible negative emotional signal,Impatience\nCaseOh,Neutral,Reaction / identification,Game / video subject,No explicit reference,No clear mental-health signal,None / unclear\nCaseOh,Positive,Reaction,Streamer,No explicit reference,Potential supportive signal (text only),Excitement\nCaseOh,Playful / teasing,Comment on chat,Chat / audience,No explicit reference,No clear mental-health signal,Humor\nCaseOh,Neutral,Game reaction / social shorthand,Game / gameplay,No explicit reference,No clear mental-health signal,Sportsmanship / approval\nCaseOh,Negative / critical,Complaint / criticism,Moderators,No explicit reference,Potential distress signal (text only),Frustration\nCaseOh,Fearful,Emotional reaction,Game / video,No explicit reference,Potential distress signal (text only),Fear\nCaseOh,Neutral,Status update,General chat / unclear,No explicit reference,No clear mental-health signal,None / unclear\nCaseOh,Curious / confused,Question,Streamer / video subject,No explicit reference,No clear mental-health signal,Curiosity / confusion\nCaseOh,Frustrated / impatient,Game command / instruction,Game / gameplay,No explicit reference,Possible negative emotional signal,Frustration\nCaseOh,Directive / intense,Game command / instruction,Game / gameplay,No explicit reference,No clear mental-health signal,Urgency / intensity\nCaseOh,Confused,Emotional reaction,Game / video,No explicit reference,Potential distress signal (text only),Confusion\nCaseOh,Frustrated / uncertain,Comment on difficulty,Game / gameplay,No explicit reference,Potential distress signal (text only),Struggle / frustration\nCaseOh,Directive / intense,Game command / instruction,Game / gameplay,No explicit reference,No clear mental-health signal,Urgency / intensity", stringsAsFactors = FALSE)
+d$stream <- factor(d$stream, levels = c("Scooter Magruder", "CaseOh"))
+tone <- tolower(d$message_tone)
+pos <- grepl("positive", tone)
+neg <- grepl("negative", tone)
+neu <- grepl("neutral", tone)
+stopifnot(all(pos + neg + neu <= 1))
+other <- !(pos | neg | neu)
+direct <- d$target == "Streamer"
+counts <- cbind(Positive=pos, Negative=neg, Neutral=neu, Other=other)
+by_chat <- rowsum(counts * 1L, d$stream)
+test <- chisq.test(table(d$stream, pos), correct = FALSE)
+draw_chat <- function(x) {
+  y <- 100 * tapply(x,d$stream,mean)
+  z <- barplot(y, ylim=c(0,110), ylab="Percentage of messages",
+               col=c("#205782","#087565"),border=NA,cex.names=0.9)
+  text(z,y+6,sprintf("%.1f%%",y))
+}
+```
+
+## Descriptive Statistics
+
+The sample included `r nrow(d)` messages from two Twitch chats. Of these, `r sum(pos)` had tone labels containing “positive,” `r sum(neg)` contained “negative,” and `r sum(neu)` contained “neutral.” The remaining `r sum(other)` labels included descriptions such as “Fearful” and “Directive / intense.” @tbl-chat-tones groups the saved labels by these words, so “Playful / positive” counts as positive.
+
+```{r}
+#| label: tbl-chat-tones
+#| tbl-cap: "Message counts by stream and wording of the tone label."
+tab <- rbind(by_chat, Total=colSums(by_chat))
+knitr::kable(cbind(tab, Total=rowSums(tab)))
+```
+
+The most frequent interaction label was game command or instruction (`r sum(d$interaction_type == "Game command / instruction")` messages). The streamer was the target of `r sum(direct)` messages. The saved labels indicated no explicit mental health reference in `r sum(d$mental_health_reference == "No explicit reference")` messages and an indirect or ambiguous reference in one. The potential impact label indicated no clear mental health signal in `r sum(d$potential_mental_health_impact == "No clear mental-health signal")` messages. Emotional content was absent or unclear in `r sum(d$emotional_content == "None / unclear")` messages.
+
+## Figures
+
+@fig-chat-positive compares the percentage of messages with positive tone labels within each stream.
+
+```{r}
+#| label: fig-chat-positive
+#| echo: false
+#| fig-height: 3.2
+#| fig-cap: "Share of tone labels containing the word positive."
+#| fig-alt: "Positive labels appeared on 12 of 31 Scooter Magruder messages and 6 of 20 CaseOh messages."
+draw_chat(pos)
+```
+
+@fig-chat-target shows how often viewers addressed the streamer directly according to the target label.
+
+```{r}
+#| label: fig-chat-target
+#| echo: false
+#| fig-height: 3.2
+#| fig-cap: "Share of messages coded as targeting the streamer."
+#| fig-alt: "The streamer was the target of 13 of 31 Scooter Magruder messages and 6 of 20 CaseOh messages."
+draw_chat(direct)
+```
+
+## The Test
+
+An exploratory Pearson chi-square test compared the proportion of positive labels across the two streams. All other labels, including unclear labels, formed the comparison group. The difference was not statistically significant, $\chi^2$(`r test$parameter`) = `r round(unname(test$statistic),3)`, *p* = `r round(test$p.value,3)`, Cramér’s *V* = `r round(sqrt(unname(test$statistic)/nrow(d)),3)`. This test addressed positive labels alone. The comparison of positive and neutral counts with negative counts was descriptive.
+
+## Qualitative Themes
+
+**Following the score.** In the football chat, one viewer noted the score with “Colts down 20-0 lol.” Another raised the possibility of a comeback with “IMAGIN E IF THEY COMEBACK.”
+
+**Giving gameplay instructions.** In CaseOh’s chat, viewers used short commands such as “FASTER” and “JUST TAKE THE GD SHOT.”
+
+**Expressing fear and confusion.** Some viewers described their own reactions to the game. One wrote “THIS GAME IS SCARY,” and another wrote “IM SO CONFUSED.”

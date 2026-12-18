@@ -1,0 +1,27 @@
+﻿# References {.unnumbered}
+
+
+Bandura, A. (1977). Social learning theory. Prentice-Hall.
+
+Chen, S., Wang, H., Yang, S., Zhang, F., Gao, X., & Liu, Z. (2024). Burnout among Chinese live streamers: Prevalence and correlates. PLOS ONE, 19(5), Article e0301984. https://doi.org/10.1371/journal.pone.0301984
+
+de Wit, J., van der Kraan, A., & Theeuwes, J. (2020). Live streams on Twitch help viewers cope with difficult periods in life. Frontiers in Psychology, 11, Article 586975. https://doi.org/10.3389/fpsyg.2020.586975
+
+Flores-Saviaga, C., Hammer, J., Flores, J. P., Seering, J., Reeves, S., & Savage, S. (2020). Audience and streamer participation at scale on Twitch [Preprint]. arXiv. https://arxiv.org/abs/2012.00215
+
+Hamilton, W. A., Garretson, O., & Kerne, A. (2014). Streaming on Twitch: Fostering participatory communities of play within live mixed media. In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (pp. 1315–1324). Association for Computing Machinery. https://doi.org/10.1145/2556288.2557048
+
+Hilvert-Bruce, Z., Neill, J. T., Sjöblom, M., & Hamari, J. (2018). Social motivations of live-streaming viewer engagement on Twitch. Computers in Human Behavior, 84, 58–67. https://doi.org/10.1016/j.chb.2018.02.013
+
+Kim, J., Wohn, D. Y., & Cha, M. (2022). Understanding and identifying the use of emotes in toxic chat on Twitch. Online Social Networks and Media, 27, Article 100180. https://doi.org/10.1016/j.osnem.2021.100180
+
+Seering, J., Kraut, R. E., & Dabbish, L. (2017). Shaping pro and anti-social behavior on Twitch through moderation and example-setting. In Proceedings of the 2017 ACM Conference on Computer Supported Cooperative Work and Social Computing (pp. 111–125). Association for Computing Machinery. https://doi.org/10.1145/2998181.2998277
+
+Sheng, J. T., & Kairam, S. R. (2020). From virtual strangers to IRL friends: Relationship development in livestreaming communities on Twitch. Proceedings of the ACM on Human-Computer Interaction, 4(CSCW2), Article 94. https://doi.org/10.1145/3415165
+
+Sjöblom, M., & Hamari, J. (2017). Why do people watch others play video games? An empirical study on the motivations of Twitch users. Computers in Human Behavior, 75, 985–996. https://doi.org/10.1016/j.chb.2016.10.019
+
+Wolff, G. H., & Shen, C. (2024). Social live-streaming use and well-being: Examining participation, financial commitment, social capital, and psychological well-being on Twitch.tv. Social Science Computer Review, 42(6), 1338–1358. https://doi.org/10.1177/08944393231224543
+
+Wulf, T., Schneider, F. M., & Queck, J. (2021). Exploring viewers’ experiences of parasocial interactions with videogame streamers on Twitch. Cyberpsychology, Behavior, and Social Networking, 24(10), 648–653. https://doi.org/10.1089/cyber.2020.0546
+

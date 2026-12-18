@@ -1,0 +1,39 @@
+# Methods
+
+<!--
+WHAT GOES HERE (Methods row, 60 points, the largest row)
+
+Another researcher should be able to repeat your study from this section alone.
+Write it as what you DID, not what you planned. Paste and revise from your Codebook and
+Qualitative Memo and your Sampling Plan and Pilot.
+
+Each heading below is one piece the rubric looks for. Keep every heading.
+-->
+
+## Unit of Analysis
+
+ The unit of analysis for this study was one individual Twitch chat message. Each message was treated as a separate observation, regardless of whether the same viewer sent multiple messages. Messages were examined based on their tone, type of interaction, and intended target to better understand how viewers communicated during livestreams.
+
+## Data Source
+
+The data for this study were collected from Twitch in October 2026. Two streamers were selected for this study, Scooter Magruder and CaseOh. Scooter Magruder’s stream featured live reactions to a Dallas Cowboys game, while CaseOh’s stream featured reactions to a scary video. These streamers provided two different entertainment environments for examining how viewers communicated through Twitch chat.
+
+## Sample
+
+The sample consisted of 51 Twitch chat messages, including 31 messages from Scooter Magruder’s stream and 20 messages from CaseOh’s stream. I used convenience sampling by collecting messages visible in screenshots taken from each stream. Each message was recorded individually for analysis. Because the sample was limited to messages visible in the screenshots, it may not represent the entire conversation or the behavior of all viewers within either stream
+
+## The Codebook
+
+The codebook was developed to organize Twitch chat messages into six variables. Message tone identified whether a message was positive, negative, neutral, or mixed. Interaction type identified how viewers communicated, such as asking questions, making jokes, or giving instructions. Target identified who or what the message was directed toward. Mental health reference identified whether a message explicitly mentioned mental health. Potential mental health impact examined whether a message could be interpreted as supportive, harmful, or having no clear mental health implications. Emotional content identified emotions expressed within each message, such as excitement, frustration, or happiness. These variables helped organize the messages and identify communication patterns without assuming how streamers or viewers actually felt. The full codebook is in Appendix A.
+
+## Cases That Did Not Fit
+
+Some messages were difficult to categorize because their wording could have multiple meanings. For example, certain video game instructions sounded threatening when taken out of context. I classified these messages as game commands under interaction type and negative under message tone when their wording expressed hostility. Using separate variables allowed me to distinguish the purpose of a message from its tone. This helped account for messages that did not fit neatly into a single category.
+
+## Preparing the Data
+
+The 51 Twitch chat messages were organized into an Excel spreadsheet, with each row representing one message. The spreadsheet included the streamer, timestamp, username, original message, and six coding variables. Messages from both streams were combined into one dataset to allow comparisons between the two streamers.
+
+## Reliability
+
+A stability check was conducted using five messages from CaseOh’s Twitch stream. Each message was evaluated across six coding variables, resulting in 30 coding decisions. Thirteen of the 30 decisions matched the original coding, producing an agreement rate of 43.3%. The exact amount of time between coding rounds was not recorded. Differences in category options between rounds may have contributed to the low agreement rate. The study was also limited by the lack of an independent second coder. These limitations should be considered when interpreting the findings.

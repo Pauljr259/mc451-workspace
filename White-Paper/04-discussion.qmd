@@ -1,0 +1,19 @@
+# Discussion
+
+<!--
+WHAT GOES HERE (Discussion row, 50 points)
+
+Now say what the results mean. The rubric looks for each heading below.
+-->
+
+## Answering the Question
+
+Positive messages appeared more frequently than negative or neutral messages across the two Twitch chats. Of the 51 messages analyzed, 18 were positive, nine were negative, nine were neutral, and 15 fell into other categories. Scooter Magruder’s chat had a higher percentage of positive messages (38.7%) than CaseOh’s chat (30%). The findings supported my hypothesis when positive and neutral messages were combined. Social Learning Theory suggests that viewers may develop similar communication behaviors by observing others. Although repeated communication patterns appeared within both chats, this study could not determine whether viewers learned these behaviors from one another.
+
+## Significance and Size
+
+The difference in positive message frequency between the two Twitch chats was not statistically significant (p = .525). The effect size was small (Cramér’s V = .089), suggesting a weak association between the streamer and whether a message received a positive tone label. Although Scooter Magruder’s chat had a higher percentage of positive messages, the evidence was insufficient to conclude that the two chats consistently differed in positive message frequency.
+
+## Limits
+
+One limitation of this study was the small sample of 51 messages from only two Twitch streamers. Because messages were collected through convenience sampling, the findings cannot represent all Twitch viewers. Another limitation was the single-coder design. Having a second independent coder would have allowed for comparisons between coding decisions and helped identify potential personal bias. Message tone was particularly vulnerable to interpretation because sarcasm, humor, and gaming instructions can be difficult to understand without additional context. The stability agreement of 43.3% also raises concerns about coding consistency. Finally, this study examined chat messages and could not establish whether those messages affected the mental health of viewers or streamers.
